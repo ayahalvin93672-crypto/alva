@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ALVA Water - Galon Segar Pituruh</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#f0f7ff;color:#111}
+.top{background:#0ea5e9;color:#fff;padding:10px;text-align:center;font-size:13px;font-weight:bold}
+header{background:#fff;padding:14px 14px 0;text-align:center}
+.logo{font-size:26px;font-weight:900;color:#0284c7}
+.logo span{color:#22c55e}
+.sub{color:#64748b;font-size:13px;margin:4px 0 10px}
+.banner{width:100%;height:170px;object-fit:cover;border-radius:16px}
+.promo{display:flex;gap:8px;margin:12px 0;overflow:auto}
+.promo div{background:#e0f2fe;border-radius:12px;padding:10px;min-width:140px;font-size:12px;font-weight:bold;color:#0369a1}
+h3{padding:0 14px;margin:14px 0 8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 14px 14px}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px #0001}
+.card img{width:100%;height:150px;object-fit:cover;background:#e0f2fe}
+.info{padding:10px}
+.badge{background:#dcfce7;color:#15803d;font-size:11px;padding:3px 7px;border-radius:20px;font-weight:bold}
+.nama{font-weight:bold;font-size:14px;margin:6px 0 2px;line-height:1.2}
+.desc{font-size:12px;color:#64748b;margin:0 0 6px}
+.harga{color:#0284c7;font-size:17px;font-weight:900}
+.harga s{color:#94a3b8;font-size:12px;font-weight:400}
+.btn{display:block;background:#22c55e;color:#fff;text-align:center;padding:11px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:14px;margin-top:8px}
+.btn2{display:block;background:#fff;color:#0284c7;border:1.5px solid #0284c7;text-align:center;padding:9px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:13px;margin-top:6px}
+.footer{background:#0f172a;color:#fff;text-align:center;padding:18px;font-size:13px;line-height:1.6}
+.wa-float{position:fixed;bottom:16px;right:16px;background:#22c55e;color:#fff;padding:13px 16px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 16px #0003;z-index:99}
+</style>
+</head>
+<body>
+<div class="top">🚚 GRATIS ONGKIR - PITURUH & SEKITAR | ORDER HARI INI, ANTAR HARI INI</div>
+<header>
+<div class="logo">ALVA <span>Water 💧</span></div>
+<div class="sub">Galon Segar • Murni • Antar Cepat - Purworejo</div>
+<img class="banner" src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=900">
+<div class="promo">
+<div>⚡ ANTAR 30 MENIT<br><small>Area Pituruh</small></div>
+<div>💧 AIR MURNI<br><small>Terjamin Segar</small></div>
+<div>💰 HARGA PAS<br><small>Tanpa Mahal</small></div>
+</div>
+</header>
+
+<h3>🔥 Paling Laris</h3>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?w=600">
+<div class="info"><span class="badge">STOK ADA</span><div class="nama">Galon Isi Ulang 19L</div><p class="desc">Air murni, segar, siap minum ⭐ 4.9 (120+)</p><div class="harga">Rp 6.000 <s>Rp 8.000</s></div>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo%20ALVA%2C%20mau%20order%20Galon%20Isi%20Ulang">🛒 BELI VIA WA</a></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600">
+<div class="info"><span class="badge">BARU</span><div class="nama">Galon Baru + Isi 19L</div><p class="desc">Galon baru segel pabrik ⭐ 4.8</p><div class="harga">Rp 45.000</div>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo%20ALVA%2C%20mau%20order%20Galon%20Baru">🛒 BELI VIA WA</a></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585232561287-1da8c23d1b6b?w=600">
+<div class="info"><span class="badge">HEMAT</span><div class="nama">Gelas 220ml - 1 Dus</div><p class="desc">Isi 48 gelas, buat acara ⭐ 5.0</p><div class="harga">Rp 25.000</div>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo%20ALVA%2C%20mau%20order%20Gelas%20Dus">🛒 BELI VIA WA</a></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600">
+<div class="info"><span class="badge">PROMO</span><div class="nama">Paket Hemat 2 Galon</div><p class="desc">Beli 2 lebih murah, antar gratis</p><div class="harga">Rp 11.000 <s>Rp 12.000</s></div>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo%20ALVA%2C%20mau%20order%20Paket%20Hemat">🛒 BELI VIA WA</a></div>
+</div>
+</div>
+
+<div class="footer">
+<b>ALVA Water - Pituruh, Purworejo</b><br>
+Buka Setiap Hari 07.00 - 20.00<br>
+WA: 0812-3456-7890<br>
+<a href="https://wa.me/6281234567890" style="color:#4ade80">Chat Sekarang →</a>
+</div>
+<a class="wa-float" href="https://wa.me/6281234567890">💬 Order WA</a>
+</body>
+</html>
